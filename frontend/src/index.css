@@ -1,0 +1,63 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;700&family=Orbitron:wght@400;600;700&family=Exo+2:wght@300;400;600&display=swap");
+@import "tailwindcss";
+
+*{
+  font-family: "poppins", sans-serif;
+}
+
+@theme {
+  --color-primary: #00A4CC;
+  --color-primary-contrast: #FFFFFF;
+
+  --color-secondary: #F9A825;
+  --color-secondary-contrast: #000000;
+
+  --color-background: #031122; /* Equivalent to 'default' */
+  --color-paper: #091E36;      /* For card-like surfaces */
+
+  --color-text: #E0F2FE;       /* Equivalent to 'primary' */
+  --color-text-secondary: #B9D7F0;
+
+  --color-error: #F44336;
+  --color-success: #4CAF50;
+
+  /*
+   * ========================================================================
+   * Typography
+   * ========================================================================
+   * Defines the font family and specific text styles.
+   */
+  --font-family-sans: "Inter", sans-serif;
+
+  --font-size-h1: 2.5rem;
+  --font-weight-h1: 700;
+
+  --font-size-h2: 2rem;
+  --font-weight-h2: 600;
+
+  --font-size-body: 1rem;
+  --font-weight-body: 400;
+
+  --font-size-button: 0.9rem;
+  --font-weight-button: 600;
+
+  /*
+   * ========================================================================
+   * Custom Styles (Borders, Shadows, etc.)
+   * ========================================================================
+   * Defines custom values for UI elements like buttons, inputs, and cards.
+   */
+  --border-radius-button: 8px;
+  --border-radius-input: 8px;
+  --border-radius-card: 12px;
+
+  --box-shadow-button: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --box-shadow-card: 0 10px 15px rgba(0, 0, 0, 0.1);
+
+  --border-input: 1px solid var(--color-paper);
+  --border-input-focus: 1px solid var(--color-primary);
+
+  --transition-timing-function-default: ease;
+  --transition-duration-default: 0.3s;
+}
